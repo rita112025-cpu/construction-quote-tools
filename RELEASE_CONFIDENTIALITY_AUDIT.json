@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "artifacts": [
+    {
+      "zip": "batch_workspace_unified_public.zip",
+      "prezip_kind": "clean extract",
+      "prezip": {
+        "files": 98,
+        "text_files": 79,
+        "zip_members": 0,
+        "skipped_binary": 19,
+        "matches": 0
+      },
+      "zip_scan": {
+        "files": 0,
+        "text_files": 79,
+        "zip_members": 101,
+        "skipped_binary": 19,
+        "matches": 0
+      },
+      "combined_matches": 0,
+      "legacy_hash_prefix_matches": 0,
+      "legacy_hash_prefix_member_paths": []
+    },
+    {
+      "zip": "boq_cleaner_batch_workspace_public.zip",
+      "prezip_kind": "clean extract",
+      "prezip": {
+        "files": 34,
+        "text_files": 32,
+        "zip_members": 0,
+        "skipped_binary": 2,
+        "matches": 0
+      },
+      "zip_scan": {
+        "files": 0,
+        "text_files": 32,
+        "zip_members": 37,
+        "skipped_binary": 2,
+        "matches": 0
+      },
+      "combined_matches": 0,
+      "legacy_hash_prefix_matches": 0,
+      "legacy_hash_prefix_member_paths": []
+    },
+    {
+      "zip": "construction_quote_parser_v0.4.2_batch_workspace.zip",
+      "prezip_kind": "clean extract",
+      "prezip": {
+        "files": 35,
+        "text_files": 20,
+        "zip_members": 0,
+        "skipped_binary": 15,
+        "matches": 0
+      },
+      "zip_scan": {
+        "files": 0,
+        "text_files": 20,
+        "zip_members": 38,
+        "skipped_binary": 15,
+        "matches": 0
+      },
+      "combined_matches": 0,
+      "legacy_hash_prefix_matches": 0,
+      "legacy_hash_prefix_member_paths": []
+    }
+  ]
+}

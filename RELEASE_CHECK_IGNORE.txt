@@ -1,0 +1,13 @@
+--- integrated copy ---
+command: git -c core.excludesFile=NUL --git-dir=<source-repo>/.git --work-tree=<integrated-copy> check-ignore -v --no-index phase3_sample.csv
+.gitignore:35:!phase3_sample.csv	phase3_sample.csv
+verbose_exit=0
+plain_check_ignore_exit=1
+result=PASS (fixture is not ignored)
+
+--- source repo ---
+command: git -c core.excludesFile=NUL -c safe.directory=<source-repo> -C <source-repo> check-ignore -v tests/fixtures/phase3_sample.csv
+.gitignore:35:!tests/fixtures/phase3_sample.csv	tests/fixtures/phase3_sample.csv
+verbose_exit=0
+plain_check_ignore_exit=1
+result=PASS (fixture is not ignored)

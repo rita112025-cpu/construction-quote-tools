@@ -1,0 +1,332 @@
+{
+  "status": "PASS",
+  "saved_unified_baseline_matches_formal_pre_switch_zip": true,
+  "zips": [
+    {
+      "zip": "batch_workspace_unified_public.zip",
+      "baseline": "saved public_zip_members_before.txt",
+      "added": [],
+      "removed": [],
+      "unchanged": [
+        "batch_workspace_unified/",
+        "batch_workspace_unified/CHANGES.md",
+        "batch_workspace_unified/README.md",
+        "batch_workspace_unified/UI_README.md",
+        "batch_workspace_unified/_batch_workspace/",
+        "batch_workspace_unified/_batch_workspace/input/",
+        "batch_workspace_unified/batch_workspace_ui.py",
+        "batch_workspace_unified/check_prerequisites.bat",
+        "batch_workspace_unified/run_all_batch_tools.bat",
+        "batch_workspace_unified/run_all_batch_tools_summarize.ps1",
+        "batch_workspace_unified/setup_environment.bat",
+        "batch_workspace_unified/start_ui.bat",
+        "batch_workspace_unified/test_fixtures/bad/corrupted.xlsx",
+        "batch_workspace_unified/test_fixtures/good/sample.csv",
+        "batch_workspace_unified/test_fixtures/good/sample.xlsx",
+        "batch_workspace_unified/test_integration.py",
+        "batch_workspace_unified/tests/test_ui_helpers.py",
+        "batch_workspace_unified/tools/boq_cleaner/.gitignore",
+        "batch_workspace_unified/tools/boq_cleaner/AGENTS.md",
+        "batch_workspace_unified/tools/boq_cleaner/UPDATE_GUIDE.md",
+        "batch_workspace_unified/tools/boq_cleaner/app.py",
+        "batch_workspace_unified/tools/boq_cleaner/batch_workspace.py",
+        "batch_workspace_unified/tools/boq_cleaner/data/歷史價格資料庫範例.csv",
+        "batch_workspace_unified/tools/boq_cleaner/excel_io.py",
+        "batch_workspace_unified/tools/boq_cleaner/export_cleaned.py",
+        "batch_workspace_unified/tools/boq_cleaner/metadata_layer.py",
+        "batch_workspace_unified/tools/boq_cleaner/requirements.txt",
+        "batch_workspace_unified/tools/boq_cleaner/samples/expected/anomaly_report.md",
+        "batch_workspace_unified/tools/boq_cleaner/samples/expected/case_manifest.csv",
+        "batch_workspace_unified/tools/boq_cleaner/samples/expected/duplicate_files.csv",
+        "batch_workspace_unified/tools/boq_cleaner/samples/expected/expected_results.csv",
+        "batch_workspace_unified/tools/boq_cleaner/samples/expected/expected_results_candidate.csv",
+        "batch_workspace_unified/tools/boq_cleaner/samples/expected/review_rows.csv",
+        "batch_workspace_unified/tools/boq_cleaner/samples/normal/synthetic_boq_sample.xlsx",
+        "batch_workspace_unified/tools/boq_cleaner/start.bat",
+        "batch_workspace_unified/tools/boq_cleaner/start_boq_confidential.bat",
+        "batch_workspace_unified/tools/boq_cleaner/tests/test_history_price.py",
+        "batch_workspace_unified/tools/boq_cleaner/tests/test_metadata_layer.py",
+        "batch_workspace_unified/tools/boq_cleaner/tests/test_sample_regression.py",
+        "batch_workspace_unified/tools/boq_cleaner/tools/__init__.py",
+        "batch_workspace_unified/tools/boq_cleaner/tools/run_sample_regression.py",
+        "batch_workspace_unified/tools/boq_cleaner/tools/sample_regression_lib.py",
+        "batch_workspace_unified/tools/construction_quote_parser/LICENSE",
+        "batch_workspace_unified/tools/construction_quote_parser/README.md",
+        "batch_workspace_unified/tools/construction_quote_parser/batch_workspace.py",
+        "batch_workspace_unified/tools/construction_quote_parser/phase3_sample.csv",
+        "batch_workspace_unified/tools/construction_quote_parser/pyproject.toml",
+        "batch_workspace_unified/tools/construction_quote_parser/quote_parser/__init__.py",
+        "batch_workspace_unified/tools/construction_quote_parser/quote_parser/attributes.py",
+        "batch_workspace_unified/tools/construction_quote_parser/quote_parser/cli.py",
+        "batch_workspace_unified/tools/construction_quote_parser/quote_parser/comparison.py",
+        "batch_workspace_unified/tools/construction_quote_parser/quote_parser/data/regression_tests.yaml",
+        "batch_workspace_unified/tools/construction_quote_parser/quote_parser/rules_loader.py",
+        "batch_workspace_unified/tools/construction_quote_parser/quote_parser/schema_validator.py",
+        "batch_workspace_unified/tools/construction_quote_parser/scripts/run_input.ps1",
+        "batch_workspace_unified/tools/construction_quote_parser/scripts/run_input.py",
+        "batch_workspace_unified/tools/construction_quote_parser/scripts/run_phase3.py",
+        "batch_workspace_unified/tools/construction_quote_parser/scripts/test_phase3_edge_cases.py",
+        "batch_workspace_unified/tools/construction_quote_parser/setup_environment.bat",
+        "batch_workspace_unified/tools/construction_quote_parser/start.bat",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/packaging-26.2-py3-none-any.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp310-cp310-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp312-cp312-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp313-cp313-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp314-cp314-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp310-cp310-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp311-cp311-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp312-cp312-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp313-cp313-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp314-cp314-win_amd64.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/setuptools-83.0.0-py3-none-any.whl",
+        "batch_workspace_unified/tools/construction_quote_parser/wheelhouse/wheel-0.47.0-py3-none-any.whl",
+        "batch_workspace_unified/tools/quote_cleaner/batch_workspace.py",
+        "batch_workspace_unified/tools/quote_cleaner/excel_io.py",
+        "batch_workspace_unified/tools/quote_cleaner/export_cleaned_quotes.py",
+        "batch_workspace_unified/tools/quote_cleaner/metadata_layer.py",
+        "batch_workspace_unified/tools/quote_cleaner/quote_cleaner.py",
+        "batch_workspace_unified/tools/quote_cleaner/requirements.txt",
+        "batch_workspace_unified/tools/quote_cleaner/start_quote_confidential.bat",
+        "batch_workspace_unified/tools/quote_cleaner/tests/test_metadata_layer.py",
+        "batch_workspace_unified/tools/quote_cleaner/tests/test_quote_cleaner.py",
+        "batch_workspace_unified/ui_helpers.py"
+      ],
+      "content_changed": [
+        {
+          "path": "batch_workspace_unified/SHA256SUMS.txt",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/TEST_REPORT.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/README.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/SHA256SUMS.txt",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/boq_cleaner.py",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/data/README.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/history_price.py",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/reports/sample_regression_latest.csv",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/reports/sample_regression_latest.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/samples/expected/actual_results.csv",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/boq_cleaner/修復紀錄.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/construction_quote_parser/.gitignore",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/construction_quote_parser/SHA256SUMS.txt",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/construction_quote_parser/quote_parser/data/comparison_rules.yaml",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/construction_quote_parser/quote_parser/data/entities.yaml",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/quote_cleaner/README.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/quote_cleaner/SHA256SUMS.txt",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "batch_workspace_unified/tools/quote_cleaner/tests/test_regression.py",
+          "classification": "expected public-remediation change"
+        }
+      ],
+      "unexpected": [],
+      "expected_change_not_observed": [],
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "unchanged": 83,
+        "content_changed": 18,
+        "unexpected": 0
+      }
+    },
+    {
+      "zip": "boq_cleaner_batch_workspace_public.zip",
+      "baseline": "formal pre-switch boq_cleaner_batch_workspace_public.zip",
+      "added": [],
+      "removed": [],
+      "unchanged": [
+        "_batch_workspace/",
+        "_batch_workspace/input/",
+        "boq_cleaner/",
+        "boq_cleaner/.gitignore",
+        "boq_cleaner/AGENTS.md",
+        "boq_cleaner/UPDATE_GUIDE.md",
+        "boq_cleaner/app.py",
+        "boq_cleaner/batch_workspace.py",
+        "boq_cleaner/data/歷史價格資料庫範例.csv",
+        "boq_cleaner/excel_io.py",
+        "boq_cleaner/export_cleaned.py",
+        "boq_cleaner/metadata_layer.py",
+        "boq_cleaner/requirements.txt",
+        "boq_cleaner/samples/expected/anomaly_report.md",
+        "boq_cleaner/samples/expected/case_manifest.csv",
+        "boq_cleaner/samples/expected/duplicate_files.csv",
+        "boq_cleaner/samples/expected/expected_results.csv",
+        "boq_cleaner/samples/expected/expected_results_candidate.csv",
+        "boq_cleaner/samples/expected/review_rows.csv",
+        "boq_cleaner/samples/normal/synthetic_boq_sample.xlsx",
+        "boq_cleaner/start.bat",
+        "boq_cleaner/start_boq_confidential.bat",
+        "boq_cleaner/tests/test_history_price.py",
+        "boq_cleaner/tests/test_metadata_layer.py",
+        "boq_cleaner/tests/test_sample_regression.py",
+        "boq_cleaner/tools/__init__.py",
+        "boq_cleaner/tools/run_sample_regression.py",
+        "boq_cleaner/tools/sample_regression_lib.py"
+      ],
+      "content_changed": [
+        {
+          "path": "boq_cleaner/README.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "boq_cleaner/SHA256SUMS.txt",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "boq_cleaner/boq_cleaner.py",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "boq_cleaner/data/README.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "boq_cleaner/history_price.py",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "boq_cleaner/reports/sample_regression_latest.csv",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "boq_cleaner/reports/sample_regression_latest.md",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "boq_cleaner/samples/expected/actual_results.csv",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "boq_cleaner/修復紀錄.md",
+          "classification": "expected public-remediation change"
+        }
+      ],
+      "unexpected": [],
+      "expected_change_not_observed": [],
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "unchanged": 28,
+        "content_changed": 9,
+        "unexpected": 0
+      }
+    },
+    {
+      "zip": "construction_quote_parser_v0.4.2_batch_workspace.zip",
+      "baseline": "formal pre-switch construction_quote_parser_v0.4.2_batch_workspace.zip",
+      "added": [],
+      "removed": [],
+      "unchanged": [
+        "_batch_workspace/",
+        "_batch_workspace/input/",
+        "construction_quote_parser/",
+        "construction_quote_parser/LICENSE",
+        "construction_quote_parser/README.md",
+        "construction_quote_parser/batch_workspace.py",
+        "construction_quote_parser/phase3_sample.csv",
+        "construction_quote_parser/pyproject.toml",
+        "construction_quote_parser/quote_parser/__init__.py",
+        "construction_quote_parser/quote_parser/attributes.py",
+        "construction_quote_parser/quote_parser/cli.py",
+        "construction_quote_parser/quote_parser/comparison.py",
+        "construction_quote_parser/quote_parser/data/regression_tests.yaml",
+        "construction_quote_parser/quote_parser/rules_loader.py",
+        "construction_quote_parser/quote_parser/schema_validator.py",
+        "construction_quote_parser/scripts/run_input.ps1",
+        "construction_quote_parser/scripts/run_input.py",
+        "construction_quote_parser/scripts/run_phase3.py",
+        "construction_quote_parser/scripts/test_phase3_edge_cases.py",
+        "construction_quote_parser/setup_environment.bat",
+        "construction_quote_parser/start.bat",
+        "construction_quote_parser/wheelhouse/packaging-26.2-py3-none-any.whl",
+        "construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp310-cp310-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp312-cp312-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp313-cp313-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/pyyaml-6.0.3-cp314-cp314-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp310-cp310-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp311-cp311-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp312-cp312-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp313-cp313-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/rapidfuzz-3.14.5-cp314-cp314-win_amd64.whl",
+        "construction_quote_parser/wheelhouse/setuptools-83.0.0-py3-none-any.whl",
+        "construction_quote_parser/wheelhouse/wheel-0.47.0-py3-none-any.whl"
+      ],
+      "content_changed": [
+        {
+          "path": "construction_quote_parser/.gitignore",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "construction_quote_parser/SHA256SUMS.txt",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "construction_quote_parser/quote_parser/data/comparison_rules.yaml",
+          "classification": "expected public-remediation change"
+        },
+        {
+          "path": "construction_quote_parser/quote_parser/data/entities.yaml",
+          "classification": "expected public-remediation change"
+        }
+      ],
+      "unexpected": [],
+      "expected_change_not_observed": [],
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "unchanged": 34,
+        "content_changed": 4,
+        "unexpected": 0
+      }
+    }
+  ]
+}

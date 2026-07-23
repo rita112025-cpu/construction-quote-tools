@@ -1,0 +1,15 @@
+# PUBLIC RELEASE CONTENTS — construction-quote-parser v0.4.2
+# 依目前維護的私人機密詞清單及本輪掃描範圍，Public ZIP 的檔名、路徑與可解析文字內容未發現已知命中。
+# 此結論不是對所有未知機密資訊的絕對保證。
+
+batch_workspace_unified_public.zip
+boq_cleaner_batch_workspace_public.zip
+construction_quote_parser_v0.4.2_batch_workspace.zip
+SHA256SUMS.txt
+RELEASE_MANIFEST.json
+PUBLIC_RELEASE_CONTENTS.txt
+TEST_REPORT.md
+RELEASE_AUDIT_REPORT.md
+RELEASE_MEMBER_DIFF.json
+RELEASE_CONFIDENTIALITY_AUDIT.json
+RELEASE_CHECK_IGNORE.txt
