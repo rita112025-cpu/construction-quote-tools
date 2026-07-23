@@ -55,7 +55,13 @@ parser 處理 `.xls`/`.xlsx`/`.xlsm` 時需要 Microsoft Excel（純 CSV 不需�
 機密掃描結論為：依目前維護的私人機密詞清單及本輪掃描範圍未發現已知命中，
 **不構成對未知機密資訊的絕對保證**。
 
-## 授權
+## License
 
-尚未附加開源授權條款，預設保留所有權利。除非另行取得授權，請勿逕行修改後
-散布或商用；如需授權方式請聯絡 repository 擁有者。
+This project is not open source. All rights are reserved.
+
+The public availability of this repository does not grant permission
+to copy, modify, redistribute, sublicense, or commercially use its
+proprietary contents.
+
+Third-party components remain subject to their respective licenses.
+See [LICENSE](LICENSE).
