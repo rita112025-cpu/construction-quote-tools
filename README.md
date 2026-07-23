@@ -16,11 +16,15 @@
 
 ## 三個下載選項
 
+三個 ZIP 已改放在 [Release v0.4.2](https://github.com/rita112025-cpu/construction-quote-tools/releases/tag/v0.4.2) 的 assets，不再直接存於 `main` 分支歷史中。
+
 | ZIP | 用途 | 何時選它 |
 |---|---|---|
-| [`batch_workspace_unified_public.zip`](batch_workspace_unified_public.zip) | 整合包：quote cleaner + BOQ cleaner + parser + 桌面 UI + 整合測試 | 想一次跑三種分析、或想用圖形介面 |
-| [`boq_cleaner_batch_workspace_public.zip`](boq_cleaner_batch_workspace_public.zip) | 只有標單（BOQ）清洗工具 | 只需要把多層階層、父子拆列的標單轉成乾淨表格 |
-| [`construction_quote_parser_v0.4.2_batch_workspace.zip`](construction_quote_parser_v0.4.2_batch_workspace.zip) | 只有報價「可比較性判定」規則引擎 | 只需要判斷兩筆報價規格是否真的可比價 |
+| [`batch_workspace_unified_public.zip`](https://github.com/rita112025-cpu/construction-quote-tools/releases/download/v0.4.2/batch_workspace_unified_public.zip) | 整合包：quote cleaner + BOQ cleaner + parser + 桌面 UI + 整合測試 | 想一次跑三種分析、或想用圖形介面 |
+| [`boq_cleaner_batch_workspace_public.zip`](https://github.com/rita112025-cpu/construction-quote-tools/releases/download/v0.4.2/boq_cleaner_batch_workspace_public.zip) | 只有標單（BOQ）清洗工具 | 只需要把多層階層、父子拆列的標單轉成乾淨表格 |
+| [`construction_quote_parser_v0.4.2_batch_workspace.zip`](https://github.com/rita112025-cpu/construction-quote-tools/releases/download/v0.4.2/construction_quote_parser_v0.4.2_batch_workspace.zip) | 只有報價「可比較性判定」規則引擎 | 只需要判斷兩筆報價規格是否真的可比價 |
+
+Release 內同時附上 [`SHA256SUMS_PUBLIC.txt`](https://github.com/rita112025-cpu/construction-quote-tools/releases/download/v0.4.2/SHA256SUMS_PUBLIC.txt)，下載後請以此檔驗證雜湊。
 
 > 註：單獨的 quote cleaner ZIP 屬於內部限定發布，未包含在此公開 repo 中。
 
