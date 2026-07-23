@@ -16,7 +16,7 @@
 
 ## 三個下載選項
 
-三個 ZIP 已改放在 [Release v0.4.2](https://github.com/rita112025-cpu/construction-quote-tools/releases/tag/v0.4.2) 的 assets，不再直接存於 `main` 分支歷史中。
+三個 ZIP 已改放在 [Release v0.4.2](https://github.com/rita112025-cpu/construction-quote-tools/releases/tag/v0.4.2) 的 assets，目前不再存放於 `main` 分支的根目錄；先前 Git 提交紀錄仍予保留，未進行歷史改寫。
 
 | ZIP | 用途 | 何時選它 |
 |---|---|---|
